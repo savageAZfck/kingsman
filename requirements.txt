@@ -1,0 +1,1 @@
+# No external dependencies (built-in Python stdlib only)
